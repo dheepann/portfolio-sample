@@ -4,7 +4,7 @@ A clean, multi-page personal portfolio website built with **HTML5** and **CSS3**
 
 ## Pages & Features
 
-- **Home (`portfolio.html`)**
+- **Home (`index.html`)**
   - Header banner introducing **Dheepan S** as a **Web Developer** with quick navigation to the contact page.
   - **About Me** section for sharing a personal and professional introduction.
   - **My Interests** card highlighting core areas like Web Development, Music, and Reading.
