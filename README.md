@@ -1,4 +1,4 @@
-# Dheepan S — Web Developer Portfolio
+# Dheepan S - Web Developer Portfolio
 
 A clean, multi-page personal portfolio website built with **HTML5** and **CSS3** to introduce my background, interests, featured projects, and contact details.
 
